@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 7, 13, 31;
+  --background-end-rgb: 7, 13, 31;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: #070D1F;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
